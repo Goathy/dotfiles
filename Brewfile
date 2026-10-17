@@ -1,0 +1,11 @@
+brew "fish"
+brew "openssh"
+brew "stow"
+
+brew "n"
+brew "jq"
+brew "fd"
+brew "git"
+brew "neovim"
+brew "ripgrep"
+brew "git-delta"
