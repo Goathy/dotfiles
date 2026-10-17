@@ -1,56 +1,40 @@
 [user]
   name = aku
-
 [gpg]
   format = ssh
-
 [commit]
   gpgsign = true
   verbose = true
-
 [tag]
   gpgsign = true
-
 [core]
   editor = nvim
   pager = delta
-
 [interactive]
   diffFilter = delta --color-only
-
 [diff]
   algorithm = histogram
   colorMoved = default
   mnemonicPrefix = true
-
 [init]
   defaultBranch = main
-
 [pull]
   rebase = true
-
 [push]
   autoSetupRemote = true
-
 [branch]
   sort = -committerdate
-
 [checkout]
   defaultRemote = origin
-
 [fetch]
   prune = true
-
 [rerere]
   enabled = true
-
 [merge]
   conflictStyle = zdiff3
   tool = nvimdiff
-
 [mergetool]
   prompt = false
   keepBackup = false
-
 [mergetool "nvimdiff"]
   layout = "LOCAL,BASE,REMOTE / MERGED"
