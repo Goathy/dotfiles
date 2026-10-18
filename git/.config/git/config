@@ -3,10 +3,10 @@
 [gpg]
   format = ssh
 [commit]
-  gpgsign = true
+  gpgsign = false
   verbose = true
 [tag]
-  gpgsign = true
+  gpgsign = false
 [core]
   editor = nvim
   pager = delta
