@@ -257,7 +257,7 @@ require("mason").setup({
 })
 require("mason-lspconfig").setup({
   ensure_installed = {
-    "yamlls", "jsonls",
+    "yamlls", "jsonls", "marksman",
     "lua_ls", "gopls",
     "ts_ls", "eslint", "oxlint"
   }
