@@ -10,6 +10,7 @@ alias vi "nvim"
 alias vim "nvim"
 alias grep "rg --color=auto"
 
+fish_ssh_agent
 source_homebrew
 
 set --global --export N_PREFIX "$HOME/.local/share"
