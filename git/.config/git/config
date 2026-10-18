@@ -1,40 +1,43 @@
+# vim: set noexpandtab ts=4 sw=4:
+
 [user]
-  name = aku
+	name = aku
+	signingkey = /home/aku/.ssh/git_sign_key.pub
 [gpg]
-  format = ssh
+	format = ssh
 [commit]
-  gpgsign = false
-  verbose = true
+	gpgsign = true
+	verbose = true
 [tag]
-  gpgsign = false
+	gpgSign = true
 [core]
-  editor = nvim
-  pager = delta
+	editor = nvim
+	pager = delta
 [interactive]
-  diffFilter = delta --color-only
+	diffFilter = delta --color-only
 [diff]
-  algorithm = histogram
-  colorMoved = default
-  mnemonicPrefix = true
+	algorithm = histogram
+	colorMoved = default
+	mnemonicPrefix = true
 [init]
-  defaultBranch = main
+	defaultBranch = main
 [pull]
-  rebase = true
+	rebase = true
 [push]
-  autoSetupRemote = true
+	autoSetupRemote = true
 [branch]
-  sort = -committerdate
+	sort = -committerdate
 [checkout]
-  defaultRemote = origin
+	defaultRemote = origin
 [fetch]
-  prune = true
+	prune = true
 [rerere]
-  enabled = true
+	enabled = true
 [merge]
-  conflictStyle = zdiff3
-  tool = nvimdiff
+	conflictStyle = zdiff3
+	tool = nvimdiff
 [mergetool]
-  prompt = false
-  keepBackup = false
+	prompt = false
+	keepBackup = false
 [mergetool "nvimdiff"]
-  layout = "LOCAL,BASE,REMOTE / MERGED"
+	layout = "LOCAL,BASE,REMOTE / MERGED"
