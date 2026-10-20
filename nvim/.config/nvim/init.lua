@@ -287,6 +287,7 @@ vim.keymap.set({ "n" }, "[d", function() vim.diagnostic.jump({ count = -1 }) end
 vim.keymap.set({ "n" }, "]d", function() vim.diagnostic.jump({ count = 1 }) end, { silent = true, noremap = true })
 vim.keymap.set({ "n" }, "<C-w>d", function() vim.diagnostic.open_float() end, { silent = true, noremap = true })
 vim.keymap.set({ "n" }, "<leader>tt", ":TabTerm<cr>", { silent = true, noremap = true })
+vim.keymap.set({ "n" }, "<leader>ft", ":PickTerm<cr>", { silent = true, noremap = true })
 
 vim.keymap.set({ "n" }, "<leader>tu", function()
     vim.cmd.packadd("nvim.undotree")
@@ -366,6 +367,34 @@ vim.api.nvim_create_user_command("TabTerm", function()
         pcall(vim.api.nvim_buf_delete, buf, { force = true })
       end)
     end,
+  })
+end, {})
+
+-- open terminals picker
+vim.api.nvim_create_user_command("PickTerm", function()
+  local items = {}
+  for _, buf in ipairs(vim.api.nvim_list_bufs()) do
+    if vim.api.nvim_buf_is_loaded(buf) and vim.bo[buf].buftype == "terminal" then
+      items[#items + 1] = { buf = buf, text = vim.api.nvim_buf_get_name(buf) }
+    end
+  end
+  if #items == 0 then
+    vim.notify("No available terminals", vim.log.levels.WARN)
+    return
+  end
+  MiniPick.start({
+    source = {
+      name = "Terminals",
+      items = items,
+      choose = function(item)
+        MiniPick.stop()
+        vim.schedule(function()
+          vim.cmd("tabnew")
+          vim.api.nvim_win_set_buf(0, item.buf)
+          vim.cmd("startinsert")
+        end)
+      end,
+    },
   })
 end, {})
 
