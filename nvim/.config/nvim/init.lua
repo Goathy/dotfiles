@@ -286,6 +286,7 @@ vim.keymap.set({ "n" }, "[T", ":tabfirst<cr>", { silent = true, noremap = true }
 vim.keymap.set({ "n" }, "[d", function() vim.diagnostic.jump({ count = -1 }) end, { silent = true, noremap = true })
 vim.keymap.set({ "n" }, "]d", function() vim.diagnostic.jump({ count = 1 }) end, { silent = true, noremap = true })
 vim.keymap.set({ "n" }, "<C-w>d", function() vim.diagnostic.open_float() end, { silent = true, noremap = true })
+vim.keymap.set({ "n" }, "<leader>tt", ":TabTerm<cr>", { silent = true, noremap = true })
 
 vim.keymap.set({ "n" }, "<leader>tu", function()
     vim.cmd.packadd("nvim.undotree")
@@ -352,6 +353,21 @@ vim.api.nvim_create_autocmd("FileType", {
 
 -- auto resize splits when the terminal's window is resized
 vim.api.nvim_create_autocmd("VimResized", { command = "wincmd =" })
+
+-- auto close for terminal tab
+vim.api.nvim_create_user_command("TabTerm", function()
+  vim.cmd("tab terminal")
+  local buf = vim.api.nvim_get_current_buf()
+  vim.api.nvim_create_autocmd("TermClose", {
+    buffer = buf,
+    once = true,
+    callback = function()
+      vim.schedule(function()
+        pcall(vim.api.nvim_buf_delete, buf, { force = true })
+      end)
+    end,
+  })
+end, {})
 
 -- lsp
 vim.diagnostic.config({
