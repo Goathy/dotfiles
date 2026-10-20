@@ -58,7 +58,6 @@ vim.opt.concealcursor = ""    -- Don't hide cursor line markup
 vim.opt.synmaxcol = 300       -- Syntax highlighting limit
 vim.opt.ruler = false         -- Disable the default ruler
 vim.opt.virtualedit = "block" -- Allow cursor to move where there is no text in visual block mode
-vim.opt.winminwidth = 5       -- Minimum window width
 vim.opt.winborder = "rounded"
 vim.opt.winminwidth = 5       -- Minimum window width
 vim.o.autocomplete = false
@@ -84,7 +83,6 @@ vim.opt.autochdir = false                                   -- don't auto change
 vim.opt.iskeyword:append("-")                               -- Treat dash as part of word
 vim.opt.path:append("**")                                   -- include subdirectories in search
 vim.opt.selection = "exclusive"                             -- Selection behavior
-vim.opt.mouse = "a"                                         -- Enable mouse support
 vim.opt.clipboard = vim.env.SSH_TTY and "" or "unnamedplus" -- Sync with system clipboard
 vim.opt.modifiable = true                                   -- Allow buffer modifications
 vim.opt.encoding = "UTF-8"                                  -- Set encoding
@@ -111,11 +109,8 @@ vim.opt.maxmempattern = 20000
 
 vim.opt.jumpoptions = "view"
 vim.opt.laststatus = 3    -- global statusline
-vim.opt.list = false
-vim.opt.linebreak = true  -- Wrap lines at convenient points
 vim.opt.list = true       -- Show some invisible characters (tabs...
 vim.opt.shiftround = true -- Round indent
-vim.opt.shiftwidth = 2    -- Size of an indent
 vim.opt.shortmess:append({ W = true, I = true, c = true, C = true })
 
 vim.g.markdown_recommended_style = 0
