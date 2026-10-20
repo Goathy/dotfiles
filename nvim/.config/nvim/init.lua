@@ -6,6 +6,7 @@ vim.pack.add({
   { src = "https://github.com/mason-org/mason.nvim.git",            version = "main" },
   { src = "https://github.com/mason-org/mason-lspconfig.nvim.git",  version = "main" },
   { src = "https://github.com/b0o/SchemaStore.nvim.git",            version = "main" },
+  { src = "https://github.com/tpope/vim-fugitive.git",              version = "master" },
 })
 
 -- pre-setup
@@ -215,6 +216,11 @@ MiniPick.setup({
 })
 local MiniExtra = require("mini.extra")
 MiniExtra.setup()
+
+--- fugitive ---
+vim.keymap.set("n", "<leader>gs", vim.cmd.Git)
+vim.keymap.set("n", "gu", ":diffget //2<CR>")
+vim.keymap.set("n", "gh", ":diffget //3<CR>")
 
 --- keymaps
 vim.keymap.set({ "n" }, "<leader>ff", MiniPick.builtin.files,
