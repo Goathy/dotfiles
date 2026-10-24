@@ -68,3 +68,6 @@ MiniPick.setup({
 })
 local MiniExtra = require("mini.extra")
 MiniExtra.setup()
+
+local MiniFiles = require("mini.files")
+MiniFiles.setup({})

@@ -18,6 +18,8 @@ vim.keymap.set({ "n" }, "<leader>ffg", require("mini.pick").builtin.grep_live,
   { silent = true, noremap = true, desc = "[F]ind [f]ind [g]rep" })
 vim.keymap.set({ "n" }, "<leader>fd", function() require("mini.extra").pickers.diagnostic() end,
   { silent = true, noremap = true, desc = "[F]ind [d]iagnostics" })
+vim.keymap.set({ "n" }, "<leader>mf", function() require("mini.files").open() end,
+  { silent = true, noremap = true, desc = "[M]ini [f]iles" })
 
 vim.keymap.set({ "i" }, "jk", "<esc>", { silent = true, noremap = true, desc = "Exit insert mode" })
 vim.keymap.set({ "n" }, "<esc>", ":noh<cr>", { silent = true, noremap = true })
