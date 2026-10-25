@@ -2,7 +2,7 @@
 
 [user]
 	name = aku
-	signingkey = /home/aku/.ssh/git_sign_key.pub
+	signingkey = /Users/aku/.ssh/id_ed25519_sk_rk_git_sign_key.pub
 [gpg]
 	format = ssh
 [commit]
