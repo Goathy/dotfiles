@@ -1,6 +1,6 @@
 # Theme
 font-size = 15
-font-family = "Source Code Pro"
+font-family = Source Code Pro
 
 # Window
 window-save-state = never
