@@ -24,3 +24,4 @@ confirm-close-surface = true
 macos-option-as-alt = true
 clipboard-paste-protection = false
 clipboard-paste-bracketed-safe = true
+quit-after-last-window-closed = true
