@@ -3,6 +3,8 @@ if vim.fn.isdirectory(undodir) == 0 then
   vim.fn.mkdir(undodir, "p")
 end
 
+vim.cmd.colorscheme("default")
+
 require("vim._core.ui2").enable({ enable = true })
 
 vim.opt.mouse = ""            -- disable mouse
