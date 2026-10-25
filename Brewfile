@@ -11,3 +11,5 @@ brew "neovim"
 brew "ripgrep"
 brew "git-delta"
 brew "tree-sitter-cli"
+
+cask "ghostty"
