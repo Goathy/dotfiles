@@ -35,6 +35,7 @@ setup:
 	@defaults write NSGlobalDomain "com.apple.springing.delay" -float 0.1 # Remove the spring loading delay for directories
 	@defaults write com.apple.finder "FXDefaultSearchScope" -string "SCcf" # When performing a search, search the current folder by default
 	@defaults write com.apple.finder "FXEnableExtensionChangeWarning" -bool false # Disable the warning when changing a file extension
+	@defaults write -g "NSConvolutionOverride1" -float 4 # Set corner radius for all windows to make them looks like rectangles
 
 	# Enable snap-to-grid for icons on the desktop and in other icon views
 	@/usr/libexec/PlistBuddy -c "Set :DesktopViewSettings:IconViewSettings:arrangeBy grid" ~/Library/Preferences/com.apple.finder.plist
