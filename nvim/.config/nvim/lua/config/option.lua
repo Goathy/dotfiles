@@ -76,9 +76,10 @@ vim.opt.clipboard = vim.env.SSH_TTY and "" or "unnamedplus" -- Sync with system 
 vim.opt.modifiable = true                                   -- Allow buffer modifications
 vim.opt.encoding = "UTF-8"                                  -- Set encoding
 
-vim.opt.smoothscroll = true
-vim.wo.foldmethod = "expr"
-vim.opt.foldlevel = 99             -- Start with all folds open
+vim.opt.foldmethod = "expr" -- Use expression for folding
+vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()" -- Use treesitter for folding
+vim.opt.foldlevel = 99 -- Start with all folds open
+
 vim.opt.formatoptions = "jcroqlnt" -- tcqj
 vim.opt.grepformat = "%f:%l:%c:%m"
 vim.opt.grepprg = "rg --vimgrep"
