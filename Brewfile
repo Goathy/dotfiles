@@ -14,3 +14,5 @@ brew "tree-sitter-cli"
 brew "ykman"
 
 cask "ghostty"
+cask "netnewswire"
+cask "jan"
