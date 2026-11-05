@@ -16,6 +16,17 @@ keymap.set({ "n" }, "<leader>ffg", require("mini.pick").builtin.grep_live, opts)
 keymap.set({ "n" }, "<leader>fd", function() require("mini.extra").pickers.diagnostic() end, opts)
 keymap.set({ "n" }, "<leader>mf", function() require("mini.files").open() end, opts)
 
+keymap.set({ "n" }, "<leader>yf", function ()
+	local path = vim.fn.expand("%:.")
+	vim.fn.setreg("+", path)
+	vim.notify("Yanked: " .. path, vim.log.levels.INFO)
+end, opts)
+keymap.set({ "n" }, "<leader>yp", function ()
+	local path = vim.fn.expand("%:p")
+	vim.fn.setreg("+", path)
+	vim.notify("Yanked: " .. path, vim.log.levels.INFO)
+end, opts)
+
 keymap.set({ "i" }, "jk", "<esc>", opts)
 keymap.set({ "n" }, "<esc>", ":noh<cr>", opts)
 
