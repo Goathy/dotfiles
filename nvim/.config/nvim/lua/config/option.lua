@@ -94,6 +94,8 @@ vim.opt.wildignore:append({ "*/node_modules/*", "*.o", "*.obj", "*.pyc", "*.clas
 
 vim.opt.diffopt:append("linematch:60")
 
+vim.opt.fillchars:append("diff:╱")
+
 vim.opt.redrawtime = 10000
 vim.opt.maxmempattern = 20000
 
