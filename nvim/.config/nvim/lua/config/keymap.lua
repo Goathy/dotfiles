@@ -27,8 +27,10 @@ keymap.set({ "n" }, "<leader>yp", function ()
 	vim.notify("Yanked: " .. path, vim.log.levels.INFO)
 end, opts)
 
-keymap.set({ "i" }, "jk", "<esc>", opts)
 keymap.set({ "n" }, "<esc>", ":noh<cr>", opts)
+-- keymap.set({ "i" }, "jk", "<esc>", opts)
+-- keymap.set({ "t" }, "jk", "<C-\\><C-n>", opts)
+keymap.set({ "t" }, "<esc>", "<C-\\><C-n>", opts)
 
 vim.keymap.set({ "n" }, "j", function() return tonumber(vim.api.nvim_get_vvar("count")) > 0 and "j" or "gj" end,
   { expr = true, noremap = true, silent = true })
@@ -37,9 +39,6 @@ vim.keymap.set({ "n" }, "k", function() return tonumber(vim.api.nvim_get_vvar("c
 
 keymap.set({ "n" }, "<C-d>", "<C-d>zz", opts)
 keymap.set({ "n" }, "<C-u>", "<C-u>zz", opts)
-
-keymap.set({ "t" }, "<esc>", "<C-\\><C-n>", opts)
-keymap.set({ "t" }, "jk", "<C-\\><C-n>", opts)
 
 keymap.set({ "n" }, "tt", ":TabTerm<cr>", opts)
 keymap.set({ "n" }, "<tab>", ":tabnext<cr>", opts)
