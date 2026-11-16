@@ -5,6 +5,11 @@
       "src": "https://github.com/b0o/SchemaStore.nvim.git",
       "version": "'main'"
     },
+    "hardtime.nvim": {
+      "rev": "721a75b9a0c2eb1fb811d34507708ee315cb04eb",
+      "src": "https://github.com/m4xshen/hardtime.nvim.git",
+      "version": "'main'"
+    },
     "mason-lspconfig.nvim": {
       "rev": "00b5473cca4db5b410ff4bae724e3b6e21f2687f",
       "src": "https://github.com/mason-org/mason-lspconfig.nvim.git",
