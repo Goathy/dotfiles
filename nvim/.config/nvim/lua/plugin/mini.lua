@@ -26,6 +26,9 @@ MiniNotify.setup({
 local MiniStatusline = require("mini.statusline")
 MiniStatusline.setup({ use_icons = true })
 
+local MiniStatuscolumn = require("mini.statuscolumn")
+MiniStatuscolumn.setup()
+
 local MiniDiff = require("mini.diff")
 MiniDiff.setup({
   view = {
