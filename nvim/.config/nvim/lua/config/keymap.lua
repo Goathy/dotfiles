@@ -28,8 +28,6 @@ keymap.set({ "n" }, "<leader>yp", function ()
 end, opts)
 
 keymap.set({ "n" }, "<esc>", ":noh<cr>", opts)
--- keymap.set({ "i" }, "jk", "<esc>", opts)
--- keymap.set({ "t" }, "jk", "<C-\\><C-n>", opts)
 keymap.set({ "t" }, "<esc>", "<C-\\><C-n>", opts)
 
 vim.keymap.set({ "n" }, "j", function() return tonumber(vim.api.nvim_get_vvar("count")) > 0 and "j" or "gj" end,
