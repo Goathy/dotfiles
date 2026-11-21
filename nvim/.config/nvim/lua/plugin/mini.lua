@@ -1,3 +1,6 @@
+local MiniIcons = require('mini.icons')
+MiniIcons.setup()
+
 local MiniCmdline = require("mini.cmdline")
 MiniCmdline.setup({
   autocorrect = { enable = false },
@@ -21,7 +24,7 @@ MiniNotify.setup({
 })
 
 local MiniStatusline = require("mini.statusline")
-MiniStatusline.setup({ use_icons = false })
+MiniStatusline.setup({ use_icons = true })
 
 local MiniDiff = require("mini.diff")
 MiniDiff.setup({
