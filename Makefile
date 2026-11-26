@@ -27,7 +27,6 @@ setup:
 	@defaults write com.apple.desktopservices "DSDontWriteUSBStores" -bool true # Avoid creating .DS_Store files on USB volumes
 	@defaults write -g "NSNavPanelExpandedStateForSaveMode" -bool true # Expand save panel by default
 	@defaults write com.apple.WindowManager "EnableStandardClickToShowDesktop" -bool false # Disable click-to-show Desktop
-	@defaults write com.apple.finder "AppleShowAllFiles" -bool false # Hide hidden files by default
 	@defaults write com.apple.finder "ShowStatusBar" -bool true # Show status bar
 	@defaults write com.apple.finder "QLEnableTextSelection" -bool true # Allow text selection in Quick Look
 	@defaults write com.apple.finder "_FXShowPosixPathInTitle" -bool false # Don't display full POSIX path as Finder window title
