@@ -23,6 +23,10 @@
 	defaultBranch = main
 [pull]
 	rebase = true
+	ff = only
+[rebase]
+	autoSquash = true
+	updateRefs = true
 [push]
 	autoSetupRemote = true
 [branch]
