@@ -2,3 +2,9 @@
 
 [alias]
 	pushf = push --force-with-lease --force-if-includes
+	rb = rebase
+	rbc = rebase --continue
+	rba = rebase --abort
+	cp = cherry-pick
+	cpc = cherry-pick --continue
+	cpa = cherry-pick --abort
