@@ -24,9 +24,11 @@
 [pull]
 	rebase = true
 	ff = only
+	autoStash = true
 [rebase]
 	autoSquash = true
 	updateRefs = true
+	autoStash = true
 [push]
 	autoSetupRemote = true
 [branch]
@@ -38,6 +40,7 @@
 [rerere]
 	enabled = true
 [merge]
+	autoStash = true
 	conflictStyle = zdiff3
 	tool = nvimdiff
 [mergetool]
@@ -47,4 +50,3 @@
 	layout = "LOCAL,BASE,REMOTE / MERGED"
 [include]
     path = ~/.config/git/alias
-
