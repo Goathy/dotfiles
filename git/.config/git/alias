@@ -1,13 +1,20 @@
 # vim: set noexpandtab ts=4 sw=4 ft=gitconfig :
 
 [alias]
-	fpush = push --force-with-lease --force-if-includes
+	pushf = push --force-with-lease --force-if-includes
+
 	rb = rebase
 	rbc = rebase --continue
 	rba = rebase --abort
+
 	cp = cherry-pick
 	cpc = cherry-pick --continue
 	cpa = cherry-pick --abort
+
 	st = status
+
 	df = diff
-	sdf = diff --staged
+	dfs = diff --staged
+
+	sw = switch
+	swc = switch --create
