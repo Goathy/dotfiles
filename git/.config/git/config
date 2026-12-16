@@ -1,4 +1,4 @@
-# vim: set noexpandtab ts=4 sw=4 set filetype gitconfig:
+# vim: set noexpandtab ts=4 sw=4 ft=gitconfig :
 
 [user]
 	name = aku
