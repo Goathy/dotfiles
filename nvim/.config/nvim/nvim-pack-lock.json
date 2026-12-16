@@ -1,7 +1,7 @@
 {
   "plugins": {
     "SchemaStore.nvim": {
-      "rev": "7fca30f2890a6acf9d21d194876c6ac960d92070",
+      "rev": "0cb3bd8fb50772b568e1bb175e893ebf77571876",
       "src": "https://github.com/b0o/SchemaStore.nvim.git",
       "version": "'main'"
     },
@@ -11,7 +11,7 @@
       "version": "'main'"
     },
     "mason-lspconfig.nvim": {
-      "rev": "00b5473cca4db5b410ff4bae724e3b6e21f2687f",
+      "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",
       "src": "https://github.com/mason-org/mason-lspconfig.nvim.git",
       "version": "'main'"
     },
@@ -21,17 +21,17 @@
       "version": "'main'"
     },
     "mini.nvim": {
-      "rev": "e4e61006afcf6b399924e64b43c1168fca7b4301",
+      "rev": "40384662369322a4f7dfa9323f91e8b0b17b33f0",
       "src": "https://github.com/nvim-mini/mini.nvim.git",
       "version": "'main'"
     },
     "nvim-lspconfig": {
-      "rev": "45a3a444b710511c39abca3b60bb6e23a21e3de5",
+      "rev": "f196f193519c804a86a0bf84d31663c3e80f6625",
       "src": "https://github.com/neovim/nvim-lspconfig.git",
       "version": "'master'"
     },
     "nvim-treesitter": {
-      "rev": "29212d826054bb2948fa9d3a99eca9bf6a050eb2",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter.git",
       "version": "'main'"
     }
