@@ -18,3 +18,5 @@
 
 	sw = switch
 	swc = switch --create
+
+	co = commit
