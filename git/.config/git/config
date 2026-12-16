@@ -50,3 +50,4 @@
 	layout = "LOCAL,BASE,REMOTE / MERGED"
 [include]
     path = ~/.config/git/alias
+    path = ~/.config/git/delta

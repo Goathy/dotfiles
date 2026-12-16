@@ -1,0 +1,10 @@
+# vim: set noexpandtab ts=4 sw=4 ft=gitconfig :
+
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	line-numbers = true
+	side-by-side = hunk,140
