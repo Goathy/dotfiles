@@ -3,10 +3,6 @@ local opts = { noremap = true, silent = true }
 
 keymap.set({ "n" }, "<leader>th", function() require("mini.diff").toggle_overlay(0) end, opts);
 
-keymap.set({ "n" }, "<leader>gs", vim.cmd.Git, opts)
-keymap.set({ "n" }, "gu", ":diffget //2<CR>", opts)
-keymap.set({ "n" }, "gh", ":diffget //3<CR>", opts)
-
 keymap.set({ "n" }, "<leader>ff", require("mini.pick").builtin.files, opts)
 keymap.set({ "n" }, "<leader>fg", require("mini.extra").pickers.git_files, opts)
 keymap.set({ "n" }, "<leader>fb", require("mini.pick").builtin.buffers, opts)
