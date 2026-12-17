@@ -20,3 +20,7 @@
 	swc = switch --create
 
 	co = commit
+
+	l = log
+
+	a = add
