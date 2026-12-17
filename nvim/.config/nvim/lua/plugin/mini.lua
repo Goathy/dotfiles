@@ -1,4 +1,4 @@
-local MiniIcons = require('mini.icons')
+local MiniIcons = require("mini.icons")
 MiniIcons.setup()
 
 local MiniCmdline = require("mini.cmdline")

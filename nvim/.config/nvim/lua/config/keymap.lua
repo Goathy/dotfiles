@@ -1,6 +1,7 @@
 local keymap = vim.keymap
 local opts = { noremap = true, silent = true }
 
+keymap.set("n", "<leader>gg", "<cmd>Neogit<cr>", opts)
 keymap.set({ "n" }, "<leader>th", function() require("mini.diff").toggle_overlay(0) end, opts);
 
 keymap.set({ "n" }, "<leader>ff", require("mini.pick").builtin.files, opts)
