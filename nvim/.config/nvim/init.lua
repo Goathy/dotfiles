@@ -7,6 +7,8 @@ vim.pack.add({
   { src = "https://github.com/b0o/SchemaStore.nvim.git",            version = "main"   },
   { src = "https://github.com/m4xshen/hardtime.nvim.git",           version = "main"   },
   { src = "https://github.com/NeogitOrg/neogit.git",                version = "master" },
+  { src = "https://github.com/sindrets/diffview.nvim.git",          version = "main"   },
+  { src = "https://github.com/m00qek/baleia.nvim.git",              version = "main"   },
 })
 
 require("config")
