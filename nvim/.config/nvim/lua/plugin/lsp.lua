@@ -1,6 +1,6 @@
 require("nvim-treesitter").setup({ install_dir = vim.fn.stdpath("data") .. "/site" })
 require("nvim-treesitter").install({
-  "yaml", "json", "markdown", "toml", "vimdoc",
+  "yaml", "json", "markdown", "markdown-inline", "toml", "vimdoc",
   "dockerfile",
   "bash", "fish",
   "lua", "luadoc",
