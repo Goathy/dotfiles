@@ -1,0 +1,5 @@
+# vim: set noexpandtab ts=4 sw=4 ft=gitconfig :
+
+[user]
+	signingkey = ~/.ssh/id_ed25519_sk_rk_git_sign_key.pub
+

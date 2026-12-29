@@ -2,7 +2,6 @@
 
 [user]
 	name = aku
-	signingkey = ~/.ssh/id_ed25519_sk_rk_git_sign_key.pub
 [gpg]
 	format = ssh
 [commit]
@@ -52,3 +51,6 @@
 [include]
     path = ~/.config/git/alias
     path = ~/.config/git/delta
+	path = ~/.config/git/general
+[includeIf "gitdir/i:~/Developer/xcode/"]
+	path = ~/.config/git/xcode
